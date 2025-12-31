@@ -1,0 +1,49 @@
+body {
+  background: #f3e5f5;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.envelope-wrapper {
+  margin-top: 120px;
+}
+
+.envelope {
+  width: 280px;
+  height: 180px;
+  background: #ff8a80;
+  margin: auto;
+  position: relative;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.letter {
+  width: 240px;
+  height: 140px;
+  background: white;
+  position: absolute;
+  bottom: -140px;
+  left: 20px;
+  padding: 10px;
+  transition: 0.6s ease;
+  border-radius: 4px;
+}
+
+.envelope.open .letter {
+  bottom: 20px;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+button {
+  padding: 10px 25px;
+  margin: 10px;
+  border: none;
+  border-radius: 20px;
+  background: #e91e63;
+  color: white;
+  font-size: 16px;
+}
